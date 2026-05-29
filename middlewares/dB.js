@@ -1,10 +1,10 @@
 const mongoose = require('mongoose')
+ const { configDotenv } = require('dotenv')
 
-const url = 'mongodb+srv://fsd10:fsd10@cluster0.tmtxvxf.mongodb.net/FSD11?appName=Cluster0'
+ configDotenv()
 
-// export const  add = () => {
+const url = process.env.DB_URL
 
-// }
 
 const connectDb = async () => {
     try {
